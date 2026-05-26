@@ -1,3 +1,4 @@
+**[Click here to view the Interactive Live Tableau Dashboard](https://public.tableau.com/views/Mpumalanga-Coal-Fleet-KPIs/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 ## South African Opencast Mining Fleet Optimization 🚜🇿🇦
 
 ### Business Problem:
